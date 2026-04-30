@@ -2,8 +2,7 @@
 
 **Evaluating Relation-Invariant Knowledge Graph Foundation Models**
 
-[![Paper](https://img.shields.io/badge/Paper-Under%20Review-lightgrey)](https://github.com/omeryt12/RGSM)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 
 ---
 
