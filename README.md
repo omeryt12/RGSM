@@ -31,27 +31,6 @@ git clone https://github.com/omeryt12/RGSM.git
 cd RGSM
 pip install -r requirements.txt
 ```
-
----
-
-## Usage
-
-### Compute RGSM Across Multiple Datasets
-
-```bash
-python run_all_rgsm.py --models ULTRA
-```
-
-To run for all three supported models:
-
-```bash
-for model in ultra trix motif; do
-    python run_all_rgsm.py
-done
-```
-
-Results are saved as a CSV with one row per dataset containing the RGSM score and computation time.
-
 ---
 
 ## Supported Models
