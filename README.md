@@ -36,35 +36,17 @@ pip install -r requirements.txt
 
 ## Usage
 
-### Compute RGSM for a Single Dataset
-
-```python
-from compute_rgsm import compute_rgsm
-
-score = compute_rgsm(
-    kg_path="path/to/dataset",
-    model="ultra"       # options: "ultra", "trix", "motif"
-)
-print(f"RGSM score: {score:.3f}")
-```
-
-Or from the command line:
-
-```bash
-python compute_rgsm.py --dataset path/to/dataset --model ultra
-```
-
 ### Compute RGSM Across Multiple Datasets
 
 ```bash
-python run_all_rgsm.py --model ultra
+python run_all_rgsm.py --models ULTRA
 ```
 
 To run for all three supported models:
 
 ```bash
 for model in ultra trix motif; do
-    python run_all_rgsm.py --model $model
+    python run_all_rgsm.py
 done
 ```
 
